@@ -10,7 +10,6 @@
 
 - 🎓 BCA Student from **New Delhi**
 - 🔭 Currently building **projects & exploring Open Source**
-
 - 🌱 Currently learning **Django, Django REST Framework & PostgreSQL**
 - 🤝 Actively working towards **Open Source Contributions (GSoC 2027)**
 - 💬 Ask me about **Python, Backend Development, Voice Assistants**
